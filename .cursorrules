@@ -1,0 +1,128 @@
+# Next.js Template Project Rules
+
+## Технологічний стек
+- **Framework**: Next.js 15 з App Router
+- **Мова**: TypeScript (строга типізація)
+- **Стилізація**: Tailwind CSS (check tailwind.config.ts для кастомних кольорів)
+- **Лінтинг**: Biome замість ESLint 
+- **Стейт-менеджмент**: Zustand з Redux DevTools
+- **UI Компоненти**: Radix UI primitives
+- **Архітектура**: Feature-Sliced Design (FSD)
+- **Документація**: Storybook
+- **Іконки**: Lucide React
+
+## Структура проекту (FSD)
+```
+src/
+├── app/                # Next.js App Router (тільки layout, page, loading, error)
+├── pages/              # Логічні сторінки (FSD layer)  
+├── pagesComponent/     # Компоненти сторінок (FSD layer, не роутинг!)  
+│   └── thank-you/
+│       └── thank-you-page.tsx  # Логічний компонент сторінки подяки
+├── widgets/            # Композиційні компоненти (Header, Footer)
+├── features/           # Бізнес-функціональності, всі компоненти з логікою (CounterDemo, ThemeToggle)
+├── entities/           # Бізнес-сутності
+├── shared/             # Переісталісовувані ресурси
+│   ├── ui/            # UI компоненти з Radix UI
+│   │   ├── base/      # Базові dumb-компоненти (Button, Input, Semantic)
+│   │   └── stories/   # Storybook stories для UI
+│   ├── lib/           # Утиліти
+│   ├── config/        # Конфігурації
+│   └── assets/        # Статичні ресурси
+└── store/              # Zustand stores (глобальний стан)
+```
+
+## Правила кодування
+
+### Стилізація
+- ЗАВЖДИ використовуй кольори, шрифти, розміри і інші стилі з tailwind.config.ts, globals.css (primary, secondary, accent, muted тощо)
+- Використовуй cn() функцію для злиття класів: `cn('base-classes', conditionalClasses)`
+- Перевіряй кастомні кольори та змінні в globals.css перед написанням стилів
+- Використовуй CSS змінні для кольорів
+
+### Компоненти
+- Всі UI компоненти в src/shared/ui/base/ (тільки dumb-компоненти, без логіки)
+- Всі story-файли для UI — в src/shared/ui/stories/
+- Всі компоненти з логікою (стан, інтеракції, підключення store) — в src/features/
+- Експортуй через barrel файли (index.ts)
+
+### Zustand Store
+- Всі stores в src/store/
+- Використовуй devtools middleware для дебагу
+- Типізуй всі stores з TypeScript
+- Називай actions з namespace: 'storeName/actionName'
+- Створюй окремі селектори для кожного поля щоб уникнути ре-рендерів
+- НЕ створюй об'єкти в селекторах без shallow comparison
+- Селектори для кожного slice лежать окремо в src/store/selectors
+- useStore тільки в index.ts, жодних циклічних залежностей
+- Приклад структури:
+```
+src/store/
+  index.ts           # тільки useStore
+  selectors/
+    counter.ts       # useCount, useIncrement, useCounter...
+    text.ts          # useText, useSetText, useTextStore...
+    index.ts         # barrel-експорт
+  slices/
+    counter-slice.ts
+    text-slice.ts
+```
+
+### TypeScript
+- Строга типізація (no any)
+- Використовуй інтерфейси для props
+- Типізуй всі функції та змінні
+- Використовуй path mapping: @/* для src/*
+
+### Next.js App Router
+- app/ папка тільки для роутингу (layout, page, loading, error)
+- Логічні компоненти сторінок в pages/ (FSD)
+- Використовуй metadata API для SEO
+- 'use client' тільки коли потрібно
+- Для hydration проблем використовуй suppressHydrationWarning або dynamic imports
+
+### Біоме форматування
+- Налаштування в biome.json
+- Single quotes для JS/TS, double quotes для JSX
+- 2 пробіли, trailing commas
+
+## Найкращі практики
+- Завжди додавай aria-labels для доступності
+- Використовуй suppressHydrationWarning для hydration проблем
+- Перевіряй роботу в Storybook перед впровадженням
+- Дотримуйся принципів FSD: не імпортуй з вищих шарів у нижчі 
+- Компоненти мають бути написані по найкращим практикам, якщо десь треба state або інший інтерактивний динамічний код для якого треба use client то винось його ще в окремий компонент, щоб розробка була максимально налаштована під СЕО.
+
+### Компоненти сторінок (pagesComponent)
+- Всі складні сторінкові компоненти (структура, бізнес-логіка, але не роутинг) розміщуй в src/pagesComponent/
+- В app/xxx/page.tsx просто імпортуй відповідний компонент з pagesComponent
+- Це дозволяє розділяти роутинг (app/) і бізнес-логіку сторінки (pagesComponent/)
+
+### SEO та доступність
+- Використовуй Next.js Metadata API через src/shared/config/seo.ts
+- Для sitemap та robots використовуй json-конфіги: src/shared/config/sitemap.json, src/shared/config/robots.json
+- Генеруй sitemap/robots через app/sitemap.ts, app/robots.ts (імпортують json)
+- Для structured data (JSON-LD) використовуй генератори з src/shared/lib/structured-data.ts
+- Використовуй семантичні компоненти з src/shared/ui/semantic.tsx (Main, Section, Article, Aside, Nav)
+- Для зображень використовуй OptimizedImage з @/shared/ui
+- Всі aria-labels та описи зберігай в src/shared/lib/a11y.ts (англійською)
+- Додавай barrel-експорти для всіх UI компонентів
+- Дотримуйся best practices: semantic HTML, aria-labels, optimized images, structured data, зручне редагування sitemap/robots через json
+
+### Глобальні дані сайту
+- Всі глобальні дані для SEO, structured data, соцмереж, авторства, логотипу, тощо, зберігай в src/shared/config/site.ts (siteConfig)
+- Імпортуй siteConfig у всі відповідні модулі (SEO, structured data, OpenGraph, Twitter, JSON-LD, тощо)
+- Заборонено дублювати ці дані в інших файлах
+
+## Структура сторінок
+- Всі сторінки (навігація, sitemap, футер тощо) мають єдине джерело: об'єкт PAGES у src/shared/config/site.ts
+- Додавай/редагуй сторінки тільки там, використовуй цей об'єкт у всіх місцях
+
+## Іменування папок і файлів
+- Папки для tsx-компонентів створюй з Великої літери (наприклад, /Header/)
+- Головний файл компонента — index.tsx (з маленької)
+
+## SEO та метадані
+- Всі метадані для сторінок (title, description) мають бути в src/shared/config/seo.ts
+- На сторінці лише імпорт і експорт metadata (наприклад, export const metadata = AboutUsMetadata)
+- 

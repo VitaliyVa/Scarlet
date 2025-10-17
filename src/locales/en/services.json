@@ -1,0 +1,36 @@
+{
+  "hero": {
+    "title": "Our Services",
+    "description": "Explore our range of hair services — from cuts and colour to styling, treatments, and extensions. Our expert team tailors each service to your style and needs, ensuring you leave feeling confident and refreshed. Book your appointment today and experience salon care at its best.",
+    "ctaButton": "Book Appointment"
+  },
+  "categories": {
+    "coloring": "Coloring",
+    "haircut": "Haircut",
+    "beauty": "Beauty",
+    "styling": "Styling"
+  },
+  "services": {
+    "solidColor": "Colouring Solid Colour",
+    "solidColorDesc": "Solid Colour is a classic all-over coloring technique that delivers a single, uniform shade from roots to ends. It enhances natural tones or transforms your look entirely, giving hair a rich, vibrant, and polished finish. Perfect for clients seeking full coverage.",
+    "highlights": "Highlights Package",
+    "highlightsDesc": "Highlights are the perfect way to refresh your look without committing to a full colour change. By lightening select strands, we create natural dimension and movement that enhances your haircut and personal style.",
+    "airtouch": "Air Touch",
+    "airtouchDesc": "AirTouch is an advanced hair colouring technique that uses air from a blow-dryer instead of teasing to separate shorter hairs. This ensures a softer grow-out, healthier hair, and beautifully blended highlights that look effortless and natural.",
+    "balayage": "Balayage",
+    "balayageDesc": "Balayage/Ombre is a freehand colouring technique where highlights are painted onto the hair for a natural, blended effect. It gives the hair dimension and brightness while keeping the grow-out soft and low-maintenance. Perfect for a fresh, effortless look.",
+    "toner": "Toner",
+    "tonerDesc": "Toner is applied after lightening to neutralize unwanted undertones and perfect your color. It adds depth, richness, and shine while ensuring your hair looks polished and professionally finished.",
+    "learnMore": "Learn more"
+  },
+  "pricing": {
+    "whatsIncluded": "What's included",
+    "bookNow": "Book Now",
+    "items": {
+      "fullHighlightsShort": "Full Highlights SHORT Length (Roots to Chin Level)",
+      "tonerMediumHair": "Toner Medium Hair",
+      "olaplex": "In-House Olaplex Treatment Fine Hair"
+    }
+  }
+}
+

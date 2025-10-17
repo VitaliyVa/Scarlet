@@ -1,0 +1,18 @@
+{
+  "pages": {
+    "home": "Home",
+    "services": "Services",
+    "team": "Team",
+    "faq": "FAQ",
+    "products": "Products",
+    "blog": "Blog",
+    "contactUs": "Contact Us",
+    "salonPolicy": "Salon Policy",
+    "thankYou": "Thank You"
+  },
+  "services": {
+    "highlightsPackage": "Highlights Package",
+    "haircutAndStyling": "Haircut and Styling"
+  }
+}
+

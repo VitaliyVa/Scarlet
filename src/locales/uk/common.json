@@ -1,0 +1,17 @@
+{
+  "welcome": "Ласкаво просимо до {{name}}",
+  "description": "Сучасний Next.js шаблон з TypeScript, Tailwind CSS, Biome та FSD архітектурою",
+  "loading": "Завантаження...",
+  "error": "Помилка",
+  "submit": "Надіслати",
+  "cancel": "Скасувати",
+  "save": "Зберегти",
+  "delete": "Видалити",
+  "edit": "Змінити",
+  "close": "Закрити",
+  "back": "Назад",
+  "next": "Далі",
+  "previous": "Назад",
+  "search": "Пошук",
+  "noResults": "Нічого не знайдено"
+}

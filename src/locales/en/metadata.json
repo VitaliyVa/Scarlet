@@ -1,0 +1,50 @@
+{
+  "site": {
+    "title": "Your Company",
+    "description": "Modern Next.js template with TypeScript, Tailwind CSS, Biome, and FSD architecture",
+    "keywords": "Next.js, React, TypeScript, Tailwind CSS, Template, Web Development"
+  },
+  "pages": {
+    "home": {
+      "title": "Home",
+      "description": "Modern Next.js template with TypeScript, Tailwind CSS, Biome, and FSD architecture"
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Learn more about our company, mission, and team"
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Get in touch with us for any questions or support"
+    },
+    "services": {
+      "title": "Services",
+      "description": "Explore our professional hair salon services and treatments"
+    },
+    "team": {
+      "title": "Our Team",
+      "description": "Meet our professional team of hair stylists and experts"
+    },
+    "faq": {
+      "title": "FAQ",
+      "description": "Frequently asked questions about our salon services"
+    },
+    "products": {
+      "title": "Products",
+      "description": "Premium hair care products for professional results"
+    },
+    "blog": {
+      "title": "Blog",
+      "description": "Latest hair care tips, trends, and advice from our experts"
+    },
+    "contactUs": {
+      "title": "Contact Us",
+      "description": "Get in touch with us for appointments and inquiries"
+    },
+    "salonPolicy": {
+      "title": "Salon Policy",
+      "description": "Our salon policies, terms, and conditions"
+    }
+  }
+}
+

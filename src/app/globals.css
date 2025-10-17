@@ -1,0 +1,424 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './swiper-custom.css';
+@import './dialog.css';
+
+@layer base {
+  :root {
+    --textColor: #cbd1e2; /* Основний колір тексту */
+    --placeholder: #262626; /* м'який текст */
+    --solidOutlines: #2e4077; /* фон */
+    --accent: #f22c12; /* Акцентний колір (кнопки, лінки) */
+    --accentLight: #f45843; /* Акцентний колір (кнопки, лінки) */
+    --background: #1e1c17; /* Основний фон */
+    --hoverBg: #131c36; /* Світлий фон */
+    --gradient: linear-gradient(180deg, rgba(181, 193, 227, 0.3) 0%, rgba(181, 193, 227, 0.15) 100%); /* Градиент */
+    --radius: 12px; /* Радіус скруглення */
+    --inputPlaceholder: #898d9b;
+    --glass-outline: #b5c1e35c;
+    /* New brand tokens */
+    --gold: linear-gradient(
+      90deg,
+      #d56605 3.01%,
+      #d37c03 14.28%,
+      #edad41 30.92%,
+      #edb541 47.77%,
+      #ffe5a2 76.22%,
+      #edc541 88.34%,
+      #e09522 99.99%
+    );
+    --dark: #1e1c17;
+  }
+
+  .dark {
+    /* --textColor: #060d23; Основний колір тексту у темі */
+    /* --background: #cbd1e2; Основний фон у темі */
+    /* --hoverBg: #aab8d9; Світлий фон у темі */
+    /* --accent: #f22c12; Акцентний колір (не змінюється) */
+    /* --placeholder: #2e4077; Placeholder у темі */
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@layer base {
+  * {
+    /* border-color: transparent; */
+  }
+  body {
+    @apply bg-background text-textColor;
+    scrollbar-width: thin;
+    scrollbar-color: var(--solidOutlines) var(--hoverBg);
+  }
+  html {
+    /* overflow-y: scroll !important; */
+    padding-right: 0 !important;
+    scroll-behavior: smooth;
+  }
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none !important;
+}
+
+::view-transition-group(root) {
+  z-index: auto !important;
+}
+
+::view-transition-image-pair(root) {
+  isolation: isolate;
+  will-change: transform, opacity, clip-path;
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+  animation: none !important;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+  animation: none !important;
+}
+
+@layer utilities {
+  .container {
+    padding: 0 12px;
+  }
+
+  /* Header schemes */
+  .header-scheme-dark {
+    --header-bg: var(--dark);
+    --header-fg: #ffffff;
+  }
+  .header-scheme-light {
+    --header-bg: #ffffff;
+    --header-fg: var(--dark);
+  }
+  .header-panel {
+    background-color: var(--header-bg);
+    color: var(--header-fg);
+  }
+}
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--solidOutlines);
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accentLight);
+}
+::-webkit-scrollbar-track {
+  background: var(--hoverBg);
+  border-radius: 8px;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--solidOutlines) var(--hoverBg);
+}
+
+html.menu-open,
+body.menu-open {
+  overflow: hidden !important;
+  position: relative !important;
+}
+
+input::placeholder {
+  color: var(--inputPlaceholder);
+  opacity: 1;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:active {
+  box-shadow: 0 0 0 1000px var(--hoverBg) inset !important;
+  -webkit-text-fill-color: var(--textColor) !important;
+  color: var(--textColor) !important;
+  border: 1px solid var(--textColor) !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.page-loading-indicator {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 3px;
+  background: var(--textColor);
+  opacity: 0.3;
+  z-index: 10001;
+  animation: loadingSlide 0.3s cubic-bezier(0.87, 0, 0.13, 1) forwards;
+}
+@keyframes loadingSlide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.3s ease-in-out forwards;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%) skewX(-15deg);
+  }
+  100% {
+    transform: translateX(200%) skewX(-15deg);
+  }
+}
+
+.button-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.button-shimmer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.3) 40%,
+    rgba(255, 255, 255, 0.6) 50%,
+    rgba(255, 255, 255, 0.3) 60%,
+    transparent 100%
+  );
+  transform: translateX(-100%) skewX(-15deg);
+}
+
+.button-shimmer:hover::before {
+  animation: shimmer 0.8s ease-in-out;
+}
+
+.button-shimmer-none::before {
+  display: none !important;
+}
+
+/* Radix UI Dialog animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes zoomOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+.animate-in {
+  animation-fill-mode: forwards;
+}
+
+.animate-out {
+  animation-fill-mode: forwards;
+}
+
+.fade-in-0 {
+  animation: fadeIn 150ms ease-out;
+}
+
+.fade-out-0 {
+  animation: fadeOut 150ms ease-in;
+}
+
+.zoom-in-95 {
+  animation: zoomIn 150ms ease-out;
+}
+
+.zoom-out-95 {
+  animation: zoomOut 150ms ease-in;
+}
+
+.slide-in-from-left-1\/2 {
+  animation: slideInFromLeft 150ms ease-out;
+}
+
+.slide-in-from-top-48\% {
+  animation: slideInFromTop 150ms ease-out;
+}
+
+.slide-out-to-left-1\/2 {
+  animation: slideOutToLeft 150ms ease-in;
+}
+
+.slide-out-to-top-48\% {
+  animation: slideOutToTop 150ms ease-in;
+}
+
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInFromTop {
+  from {
+    transform: translateY(-48%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideOutToLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes slideOutToTop {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-48%);
+  }
+}
+
+/* Mobile Menu Animations */
+.mobile-menu-panel {
+  transform: translateY(-100%);
+  opacity: 0;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
+}
+
+.mobile-menu-panel.open {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.mobile-menu-item {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.mobile-menu-item.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mobile-menu-item:nth-child(1).animate { transition-delay: 0.1s; }
+.mobile-menu-item:nth-child(2).animate { transition-delay: 0.15s; }
+.mobile-menu-item:nth-child(3).animate { transition-delay: 0.2s; }
+.mobile-menu-item:nth-child(4).animate { transition-delay: 0.25s; }
+.mobile-menu-item:nth-child(5).animate { transition-delay: 0.3s; }
+.mobile-menu-item:nth-child(6).animate { transition-delay: 0.35s; }
+.mobile-menu-item:nth-child(7).animate { transition-delay: 0.4s; }
+.mobile-menu-item:nth-child(8).animate { transition-delay: 0.45s; }
+.mobile-menu-item:nth-child(9).animate { transition-delay: 0.5s; }
+
+.mobile-menu-social {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.mobile-menu-social.animate {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.6s;
+}
+
+.hamburger-button {
+  transition: transform 0.3s ease;
+}
+
+.hamburger-button.open {
+  transform: rotate(90deg);
+}
+
+.hamburger-icon {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.hamburger-icon.open {
+  transform: rotate(180deg);
+  opacity: 0;
+}
+
+.close-icon {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  transform: rotate(-90deg);
+  opacity: 0;
+}
+
+.close-icon.open {
+  transform: rotate(0deg);
+  opacity: 1;
+}

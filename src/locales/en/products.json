@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "title": "Shop Professional Hair Care",
+    "description": "Discover our selection of professional hair care products designed to keep your hair healthy, shiny, and full of life. Shop trusted salon-quality formulas to elevate your daily routine.",
+    "ctaButton": "Shop Now"
+  },
+  "categories": {
+    "all": "All Products",
+    "shampooConditioner": "Shampoo & Conditioner",
+    "hairMasque": "Hair Masque",
+    "hairBrush": "Hair Brush",
+    "stylingProducts": "Styling Products",
+    "mensStyling": "Men's Styling",
+    "oilLeaveIn": "Oil & Leave-In Treatment"
+  },
+  "products": {
+    "inStock": "In stock",
+    "outOfStock": "Out of stock",
+    "buyNow": "Buy now",
+    "brands": {
+      "oribe": "ORIBE",
+      "olaplex": "OLAPLEX",
+      "kerastase": "KÉRASTASE",
+      "morocanoil": "MOROCCANOIL"
+    },
+    "items": {
+      "oribeFoundationMist": "Oribe Foundation Mist",
+      "olaplexBondShampoo": "Olaplex Bond Intense Moisture Shampoo",
+      "olaplexBondConditioner": "Olaplex Bond Intense Moisture Conditioner",
+      "kerastaseElixir": "Kérastase Elixir Ultime",
+      "olaplexBondMasque": "Olaplex Bond Intense Moisture Masque",
+      "kerastaseMasque": "Kérastase Masquintense",
+      "oribeGoldLust": "Oribe Gold Lust Repair & Restore Masque",
+      "morocanOilMasque": "Moroccanoil Intense Hydrating Mask",
+      "oribeSpray": "Oribe Dry Texturizing Spray",
+      "kerastaseSerum": "Kérastase Serum Therapiste",
+      "olaplexOil": "Olaplex No.7 Bonding Oil",
+      "morocanOil": "Moroccanoil Treatment"
+    }
+  }
+}
+

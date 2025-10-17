@@ -1,0 +1,38 @@
+{
+  "buttons": {
+    "submit": "Надіслати",
+    "cancel": "Скасувати",
+    "save": "Зберегти",
+    "delete": "Видалити",
+    "edit": "Змінити",
+    "close": "Закрити",
+    "back": "Назад",
+    "next": "Далі",
+    "previous": "Назад",
+    "confirm": "Підтвердити",
+    "continue": "Продовжити",
+    "learnMore": "Детальніше"
+  },
+  "modal": {
+    "close": "Закрити",
+    "confirm": "Підтвердити",
+    "cancel": "Скасувати"
+  },
+  "datePicker": {
+    "selectDate": "Оберіть дату",
+    "selectTime": "Оберіть час",
+    "today": "Сьогодні",
+    "clear": "Очистити"
+  },
+  "notification": {
+    "success": "Успіх",
+    "error": "Помилка",
+    "warning": "Увага",
+    "info": "Інформація"
+  },
+  "loading": "Завантаження...",
+  "noResults": "Нічого не знайдено",
+  "search": "Пошук",
+  "filter": "Фільтр",
+  "reset": "Скинути"
+}

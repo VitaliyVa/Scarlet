@@ -1,0 +1,115 @@
+{
+  "hero": {
+    "title": "Your New Hair Home in Toronto",
+    "description": "Where beauty meets style — let us create the look you'll love.",
+    "ctaButton": "Book Appointment"
+  },
+  "about": {
+    "title": "About Us",
+    "intro": "Welcome to Scarlett O'Hair Salon, a full-service beauty destination in the heart of Etobicoke, Toronto.\nOur talented team of stylists is passionate about creating personalized styles — from chic cuts to vibrant colors — that highlight your natural beauty and boost your confidence.",
+    "mission": "We believe every visit should feel warm, fun, and inspiring. From the moment you walk in, our goal is to make you feel at home while achieving your dream look.",
+    "founder": "Founded by Oksana Savaryn, Scarlett O'Hair Salon brings together expertise, passion, and creativity. As owner and director, Oksana ensures every guest enjoys exceptional service in a welcoming atmosphere."
+  },
+  "newLook": {
+    "title": "Ready for a fresh ",
+    "titleHighlight": "new look",
+    "description": "Your journey to confidence starts with great hair. Let's create your perfect look together.",
+    "ctaButton": "Book Appointment"
+  },
+  "services": {
+    "title": "Signature Services",
+    "viewAllButton": "View All Services",
+    "items": {
+      "airtouch": "AirTouch",
+      "balayage": "Balayage",
+      "colouring": "Colouring Solid Colour",
+      "womenHaircut": "Women's Haircut",
+      "menHaircut": "Men's Haircut",
+      "hairTreatments": "Hair Treatments & Care"
+    }
+  },
+  "whyUs": {
+    "title": "Why Choose Us",
+    "advantages": {
+      "professionals": {
+        "title": "Highly Skilled Professionals",
+        "description": "Years of hands-on expertise and precision in every service."
+      },
+      "consultations": {
+        "title": "Personalized Consultations",
+        "description": "We listen first — every look is tailored to you."
+      },
+      "products": {
+        "title": "Premium Products",
+        "description": "Only trusted, salon-grade formulas touch your hair."
+      },
+      "atmosphere": {
+        "title": "Warm & Welcoming Atmosphere",
+        "description": "A relaxing space where you'll feel right at home."
+      }
+    }
+  },
+  "instagram": {
+    "title": "Check Us Out On Instagram"
+  },
+  "reviews": {
+    "title": "Client ",
+    "titleHighlight": "Love",
+    "readMore": "Read more"
+  },
+  "gallery": {
+    "title": "Gallery"
+  },
+  "contact": {
+    "title": "Contact & Location",
+    "phone": {
+      "label": "Phone",
+      "number": "+14169681300",
+      "display": "+1 (416) 968 1300"
+    },
+    "email": {
+      "label": "E-Mail",
+      "address": "Info@scarlettohair.ca"
+    },
+    "location": {
+      "label": "Location",
+      "address": "322 Scarlett Rd\nToronto, ON\nM9A 4S4\nCanada"
+    },
+    "hours": {
+      "title": "Working Hours",
+      "monday": "Monday",
+      "mondayTime": "Closed",
+      "tuesday": "Tuesday",
+      "tuesdayTime": "9:00 am - 6:00 pm",
+      "wednesday": "Wednesday",
+      "wednesdayTime": "9:00 am - 6:00 pm",
+      "thursday": "Thursday",
+      "thursdayTime": "9:00 am - 6:00 pm",
+      "friday": "Friday",
+      "fridayTime": "9:00 am - 6:00 pm",
+      "saturday": "Saturday",
+      "saturdayTime": "9:00 am - 4:00 pm",
+      "sunday": "Sunday",
+      "sundayTime": "Closed"
+    }
+  },
+  "consultation": {
+    "title": "Need an Consultation?",
+    "description": "Feel free to reach out to us with any questions or concerns you may have.",
+    "form": {
+      "fullName": "Full Name",
+      "email": "Email",
+      "phone": "Phone number",
+      "comment": "Comment",
+      "sendButton": "Send Requests",
+      "or": "or",
+      "callButton": "Call"
+    },
+    "validation": {
+      "required": "This field is required",
+      "invalidEmail": "Please enter a valid email",
+      "invalidPhone": "Please enter a valid phone number"
+    }
+  }
+}
+

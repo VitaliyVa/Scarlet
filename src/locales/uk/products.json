@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "title": "Магазин професійного догляду за волоссям",
+    "description": "Відкрийте для себе наш вибір професійних засобів для догляду за волоссям, розроблених для підтримки здоров'я, блиску та життєвої сили вашого волосся. Купуйте перевірені салонні формули для покращення вашого щоденного догляду.",
+    "ctaButton": "Купити зараз"
+  },
+  "categories": {
+    "all": "Всі продукти",
+    "shampooConditioner": "Шампунь і кондиціонер",
+    "hairMasque": "Маски для волосся",
+    "hairBrush": "Щітки для волосся",
+    "stylingProducts": "Засоби для укладання",
+    "mensStyling": "Чоловіча укладка",
+    "oilLeaveIn": "Олії та незмивні засоби"
+  },
+  "products": {
+    "inStock": "В наявності",
+    "outOfStock": "Немає в наявності",
+    "buyNow": "Купити зараз",
+    "brands": {
+      "oribe": "ORIBE",
+      "olaplex": "OLAPLEX",
+      "kerastase": "KÉRASTASE",
+      "morocanoil": "MOROCCANOIL"
+    },
+    "items": {
+      "oribeFoundationMist": "Oribe Foundation Mist",
+      "olaplexBondShampoo": "Olaplex Bond Intense Moisture Shampoo",
+      "olaplexBondConditioner": "Olaplex Bond Intense Moisture Conditioner",
+      "kerastaseElixir": "Kérastase Elixir Ultime",
+      "olaplexBondMasque": "Olaplex Bond Intense Moisture Masque",
+      "kerastaseMasque": "Kérastase Masquintense",
+      "oribeGoldLust": "Oribe Gold Lust Repair & Restore Masque",
+      "morocanOilMasque": "Moroccanoil Intense Hydrating Mask",
+      "oribeSpray": "Oribe Dry Texturizing Spray",
+      "kerastaseSerum": "Kérastase Serum Therapiste",
+      "olaplexOil": "Olaplex No.7 Bonding Oil",
+      "morocanOil": "Moroccanoil Treatment"
+    }
+  }
+}
+

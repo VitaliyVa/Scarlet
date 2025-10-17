@@ -1,0 +1,17 @@
+{
+  "hero": {
+    "title": "Blog",
+    "description": "The Scarlett O' Hair Blog is your guide to the world of beauty. Here you'll find helpful tips, fresh ideas, and inspiration for hair care and creating stylish looks."
+  },
+  "posts": {
+    "winterTrends2025": "Hair Trends for Winter 2025",
+    "winterTrendsExcerpt": "While wintertime is the season for bundling up and taking things slow, the dry weather can cause unnecessary stress for out hair...."
+  },
+  "categories": {
+    "hairCare": "Hair Care",
+    "styling": "Styling",
+    "trends": "Trends",
+    "tips": "Tips"
+  }
+}
+

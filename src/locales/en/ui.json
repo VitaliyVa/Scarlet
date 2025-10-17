@@ -1,0 +1,39 @@
+{
+  "buttons": {
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "confirm": "Confirm",
+    "continue": "Continue",
+    "learnMore": "Learn More"
+  },
+  "modal": {
+    "close": "Close modal",
+    "confirm": "Confirm action",
+    "cancel": "Cancel action"
+  },
+  "datePicker": {
+    "selectDate": "Select date",
+    "selectTime": "Select time",
+    "today": "Today",
+    "clear": "Clear"
+  },
+  "notification": {
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Information"
+  },
+  "loading": "Loading...",
+  "noResults": "No results found",
+  "search": "Search",
+  "filter": "Filter",
+  "reset": "Reset"
+}
+

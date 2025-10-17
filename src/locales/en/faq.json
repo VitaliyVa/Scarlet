@@ -1,0 +1,129 @@
+{
+  "hero": {
+    "title": "Frequently Asked Questions",
+    "description": "We know that visiting a salon is more than just a haircut or color — it's an experience. To make your time with us as smooth and enjoyable as possible, we've put together answers to the questions our clients ask most often.",
+    "subtitle": "From booking and pricing to treatments and aftercare, here you'll find everything you need to know before your next visit. And if you don't see your question answered here, our team is just a call or message away — always happy to help."
+  },
+  "categories": {
+    "visiting": {
+      "title": "Visiting",
+      "questions": [
+        {
+          "question": "What are your salon hours?",
+          "answer": "We are open Tuesday through Friday from 9:00 AM to 6:00 PM, and Saturday from 9:00 AM to 4:00 PM. We are closed on Sundays and Mondays."
+        },
+        {
+          "question": "Where are you located?",
+          "answer": "We are located at 322 Scarlett Rd, Toronto, ON M9A 4S4, Canada. Free street parking is available nearby."
+        },
+        {
+          "question": "Is parking available?",
+          "answer": "Yes, free street parking is available on Scarlett Road and surrounding streets. There is also a public parking lot nearby."
+        }
+      ]
+    },
+    "booking": {
+      "title": "Booking",
+      "questions": [
+        {
+          "question": "How do I book an appointment?",
+          "answer": "You can book an appointment by calling us at +1 (416) 968-1300, messaging us on Instagram, or filling out the consultation form on our website."
+        },
+        {
+          "question": "Can I book online?",
+          "answer": "Currently, we accept bookings by phone and through our consultation form. Online booking is coming soon!"
+        },
+        {
+          "question": "How far in advance should I book?",
+          "answer": "We recommend booking at least 1-2 weeks in advance, especially for color services and weekends. However, we often have same-week availability."
+        }
+      ]
+    },
+    "services": {
+      "title": "Services",
+      "questions": [
+        {
+          "question": "What services do you offer?",
+          "answer": "We offer a full range of hair services including cuts, color, highlights, balayage, AirTouch, treatments, styling, and extensions. We also offer nail and brow services."
+        },
+        {
+          "question": "Do you offer consultations?",
+          "answer": "Yes! We offer free consultations for all new clients and for major color transformations. This helps us understand your goals and create the perfect plan."
+        },
+        {
+          "question": "How long do services take?",
+          "answer": "Service times vary: haircuts take 45-60 minutes, color services range from 2-4 hours depending on technique, and treatments take 30-60 minutes."
+        }
+      ]
+    },
+    "treatments": {
+      "title": "Treatments",
+      "questions": [
+        {
+          "question": "What hair treatments do you offer?",
+          "answer": "We offer Olaplex treatments, deep conditioning masks, keratin treatments, and scalp treatments. All treatments are customized to your hair's needs."
+        },
+        {
+          "question": "How often should I get a treatment?",
+          "answer": "For best results, we recommend treatments every 4-6 weeks, or with every color service to maintain healthy, strong hair."
+        },
+        {
+          "question": "Are your products professional grade?",
+          "answer": "Yes, we exclusively use professional salon-grade products from trusted brands to ensure the best results and hair health."
+        }
+      ]
+    },
+    "policies": {
+      "title": "Policies",
+      "questions": [
+        {
+          "question": "What is your cancellation policy?",
+          "answer": "We require 24-hour notice for cancellations or rescheduling. Late cancellations or no-shows may be subject to a cancellation fee."
+        },
+        {
+          "question": "What if I'm late for my appointment?",
+          "answer": "Please arrive on time. If you're running late, call us immediately. Arriving more than 15 minutes late may result in shortened service or rescheduling."
+        },
+        {
+          "question": "Do you offer refunds?",
+          "answer": "Client satisfaction is our priority. If you're unhappy with your service, please contact us within 48 hours and we'll work to make it right."
+        }
+      ]
+    },
+    "community": {
+      "title": "Community",
+      "questions": [
+        {
+          "question": "Are you accepting new stylists?",
+          "answer": "We're always looking for talented, passionate stylists to join our team! Please fill out our Join Our Team form or email your resume to us."
+        },
+        {
+          "question": "Do you offer education or training?",
+          "answer": "Yes, we provide continuous education for our team and occasionally host workshops. Follow us on Instagram for updates on upcoming events."
+        },
+        {
+          "question": "Can I follow you on social media?",
+          "answer": "Absolutely! Find us on Instagram and Facebook @scarlettohairsalon for inspiration, tips, and behind-the-scenes content."
+        }
+      ]
+    },
+    "payments": {
+      "title": "Payments",
+      "questions": [
+        {
+          "question": "What payment methods do you accept?",
+          "answer": "We accept cash, debit, credit cards (Visa, Mastercard, American Express), and Interac e-Transfer."
+        },
+        {
+          "question": "Do you require a deposit?",
+          "answer": "Deposits may be required for first-time clients or for services over 3 hours. This will be communicated when booking."
+        },
+        {
+          "question": "Is gratuity expected?",
+          "answer": "Gratuity is appreciated but never expected. If you're happy with your service, tips can be given in cash or added to your card payment."
+        }
+      ]
+    }
+  }
+}
+

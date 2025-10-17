@@ -1,0 +1,17 @@
+{
+  "pages": {
+    "home": "Головна",
+    "services": "Послуги",
+    "team": "Команда",
+    "faq": "Питання",
+    "products": "Продукти",
+    "blog": "Блог",
+    "contactUs": "Контакти",
+    "salonPolicy": "Політика",
+    "thankYou": "Дякуємо"
+  },
+  "services": {
+    "highlightsPackage": "Пакет мелірування",
+    "haircutAndStyling": "Стрижка та укладка"
+  }
+}

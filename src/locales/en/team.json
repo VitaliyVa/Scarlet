@@ -1,0 +1,84 @@
+{
+  "hero": {
+    "title": "Meet the Artists Behind Your Look",
+    "subtitle": "Exceptional talent. Personalized service. Ukrainian artistry.",
+    "description": "Our diverse team brings together years of international experience, advanced training, and genuine passion for hair artistry. From precision cuts to innovative color techniques, each team member is dedicated to helping you achieve your hair goals while maintaining the health and integrity of your hair.",
+    "founder": {
+      "name": "Oksana Savaryn - Founder & Director",
+      "title": "Master Stylist | Leading Expert"
+    }
+  },
+  "members": {
+    "oksana": {
+      "name": "Oksana Savaryn",
+      "position": "Founder & Director",
+      "subtitle": "Master Stylist | Leading Expert | 15+ Years Experience",
+      "description": "Oksana is the visionary behind Scarlett O'Hair Salon, bringing over 15 years of international experience to Toronto. Trained in advanced European techniques and specialized in precision cutting and custom color, she leads the team with passion and expertise. Her commitment to continuous education and personalized service ensures every client leaves feeling confident and beautiful.",
+      "specialties": "Custom color design, precision cutting, balayage, AirTouch, client consultation"
+    },
+    "slava": {
+      "name": "Slava",
+      "position": "Senior Stylist",
+      "subtitle": "Sassoon-Trained Expert | 11+ Years Experience",
+      "description": "Slava brings precision and innovation to every appointment. Trained at the prestigious Sassoon School, he stays ahead of trends while specializing in both cutting and color techniques. His athletic background in tennis brings dynamic energy to his meticulous approach to hair artistry.",
+      "specialties": "Advanced cutting techniques, modern color applications, trend-forward styling"
+    },
+    "irynaPetrenko": {
+      "name": "Iryna Petrenko",
+      "position": "Senior Stylist",
+      "subtitle": "Color Specialist | 10+ Years Experience",
+      "description": "Iryna is a color expert with a keen eye for detail and a passion for creating beautiful, natural-looking results. Her extensive training in modern coloring techniques and her warm personality make every appointment a pleasant experience. She specializes in creating dimensional color and healthy hair transformations.",
+      "specialties": "Balayage, highlights, color correction, hair treatments"
+    },
+    "maria": {
+      "name": "Maria",
+      "position": "Nail & Brow Specialist",
+      "subtitle": "Beauty Expert | 8+ Years Experience",
+      "description": "Maria brings artistry and precision to nail care and brow shaping. Her attention to detail and gentle approach ensure every service is relaxing and results in polished, professional results. She stays current with the latest trends in nail art and brow design.",
+      "specialties": "Manicure, pedicure, nail art, brow shaping, brow tinting"
+    },
+    "riccardo": {
+      "name": "Riccardo",
+      "position": "Senior Stylist & Mentor",
+      "subtitle": "Italian Master | 20+ Years Experience",
+      "description": "Riccardo brings European sophistication and decades of experience to the salon. As a mentor to junior stylists, he shares his vast knowledge of classic and contemporary techniques. His refined approach and warm personality create a luxury experience for every client.",
+      "specialties": "Classic cuts, men's grooming, styling, team mentorship"
+    },
+    "viktoriia": {
+      "name": "Viktoriia",
+      "position": "Master Stylist",
+      "subtitle": "Creative Specialist | 12+ Years Experience",
+      "description": "Viktoriia combines technical skill with creative vision to deliver stunning transformations. Her expertise in both cutting and coloring, along with her friendly demeanor, makes her a client favorite. She excels at understanding each client's unique style and bringing their vision to life.",
+      "specialties": "Creative coloring, precision cutting, styling, hair extensions"
+    },
+    "irynaRadchyshyn": {
+      "name": "Iryna Radchyshyn",
+      "position": "Senior Stylist",
+      "subtitle": "Hair Artist | 9+ Years Experience",
+      "description": "Iryna is passionate about creating beautiful, wearable styles that enhance each client's natural beauty. Her warm personality and technical expertise make every appointment enjoyable and result in stunning transformations. She specializes in creating low-maintenance, high-impact looks.",
+      "specialties": "Balayage, ombre, cutting, styling, bridal hair"
+    }
+  },
+  "joinTeam": {
+    "title": "Join Our ",
+    "titleHighlight": "Dream Team",
+    "description": "Scarlett O'Hair Salon is more than just a workplace — it's a creative community where Ukrainian artistry meets Toronto's diverse beauty culture. We offer opportunities for growth, continuous education, and the chance to work with a supportive team that values both technical skill and personal development.",
+    "subtitle": "We believe in continuous education, staying current with trends, and most importantly, listening to your needs. Your satisfaction is our shared goal.",
+    "form": {
+      "fullName": "Full Name",
+      "email": "Email",
+      "phone": "Phone number",
+      "resumeLink": "Resume link",
+      "portfolioLink": "Portfolio link",
+      "comment": "Comment",
+      "submitButton": "Join Our Team"
+    },
+    "validation": {
+      "required": "This field is required",
+      "invalidEmail": "Please enter a valid email",
+      "invalidPhone": "Please enter a valid phone number",
+      "invalidUrl": "Please enter a valid URL"
+    }
+  }
+}
+

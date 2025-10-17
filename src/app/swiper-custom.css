@@ -1,0 +1,91 @@
+/* Кастомні стилі для Swiper pagination на мобільних */
+@media (max-width: 768px) {
+  /* Контейнер pagination */
+  .swiper-pagination {
+    position: relative !important;
+    margin-top: 20px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+
+  /* Базові стилі для всіх bullets */
+  .swiper-pagination-bullet {
+    width: 10px !important;
+    height: 10px !important;
+    background: currentColor !important;
+    opacity: 0.3 !important;
+    border-radius: 50% !important;
+    margin: 0 !important;
+    transition: all 0.3s ease !important;
+  }
+
+  /* Активний bullet - довга лінія */
+  .swiper-pagination-bullet-active {
+    width: 40px !important;
+    height: 10px !important;
+    border-radius: 4px !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Desktop - pagination прихована */
+@media (min-width: 769px) {
+  .swiper-pagination {
+    display: none !important;
+  }
+}
+
+/* Post Images Pagination - custom styles */
+[class*="post-images-pagination-"] {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+[class*="post-images-pagination-"] .swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  background: #1e1c17 !important;
+  opacity: 0.3 !important;
+  border-radius: 50% !important;
+  margin: 0 !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+[class*="post-images-pagination-"] .swiper-pagination-bullet-active {
+  width: 40px !important;
+  height: 10px !important;
+  border-radius: 4px !important;
+  opacity: 1 !important;
+}
+
+/* Recent Posts Pagination - custom styles */
+.recent-posts-pagination {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+.recent-posts-pagination .swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  background: #1e1c17 !important;
+  opacity: 0.3 !important;
+  border-radius: 50% !important;
+  margin: 0 !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+.recent-posts-pagination .swiper-pagination-bullet-active {
+  width: 40px !important;
+  height: 10px !important;
+  border-radius: 4px !important;
+  opacity: 1 !important;
+}
+
